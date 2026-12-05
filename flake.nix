@@ -43,14 +43,14 @@
     # store) and boots it.
     emulator = pkgs.writeShellScriptBin "muse-emulator" ''
       set -euo pipefail
-      if ! ${sdk}/cmdline-tools/latest/bin/avdmanager list avd -c | grep -qx ${avdName}; then
+      if ! ${android.androidsdk}/bin/avdmanager list avd -c | grep -qx ${avdName}; then
         echo "Creating AVD '${avdName}'..."
-        echo no | ${sdk}/cmdline-tools/latest/bin/avdmanager create avd \
+        echo no | ${android.androidsdk}/bin/avdmanager create avd \
           --name ${avdName} \
           --package "system-images;android-${platformVersion};${systemImageType};${abi}" \
           --device pixel_7
       fi
-      exec ${sdk}/emulator/emulator -avd ${avdName} "$@"
+      exec ${android.androidsdk}/bin/emulator -avd ${avdName} "$@"
     '';
   in {
     devShells.${system}.default = pkgs.mkShell {
