@@ -1,6 +1,6 @@
 # Muse
 
-> Disclaimer: All coding in this project was done without the use of LLM's and dates back to my summer break 2024. In order to make this project more presentable, I decided to write a proper readme. As I didn't have the time to familiarise myself with the details of the codebase again, I let an LLM take a look at the code and generate the 'What to build next' section of this readme for when I want to get back to this project.
+> Disclaimer: Most of the App code was written in 2024, before I learned to use LLM's for coding :). Since then the project was frozen in time and I have now decided to get this project into a publisheable state. In order to be able to still call this mine, I am purposefully not using LLM's for this project. Claude only helped me with the nix shell and updating packages because I can't be bothered with the dependency hell.
 
 Muse is a Flutter app for music practice. It aims to bring together a collection of tools which help you practice: a metronome, a tuner, and a transcription tool.
 
@@ -49,7 +49,7 @@ Audio files are stored in the app's database/application directory under their t
 
 ### Prerequisites
 
-- Flutter SDK compatible with Dart `3.4.3` or later.
+- Flutter SDK with Dart 3.4.3 or later (the flake provides one).
 - A physical device or emulator configured for the target platform.
 - Microphone permission for the tuner.
 
