@@ -1,6 +1,6 @@
 # Muse
 
-> Disclaimer: Most of the App code was written in 2024, before I learned to use LLM's for coding :). Since then the project was frozen in time and I have now decided to get this project into a publisheable state. In order to be able to still call this mine, I am purposefully not using LLM's for this project. Claude only helped me with the nix shell and updating packages because I can't be bothered with the dependency hell.
+> Disclaimer: Most of the App code was written in 2024, before I learned to use LLM's for coding :). Since then the project was frozen in time and I have recently decided to get this project into a publisheable state. In order to be able to still call this mine, I am purposefully not using LLM's for this project. Claude only helped me with the nix shell and updating packages because I can't be bothered with the dependency hell.
 
 Muse is a Flutter app for music practice. It aims to bring together a collection of tools which help you practice: a metronome, a tuner, and a transcription tool.
 
@@ -61,6 +61,14 @@ flutter run
 ```
 
 The app includes local path packages, so clone the complete repository rather than copying only the root Flutter project.
+
+## Screenshots
+
+<p align="center">
+    <img src="screenshots/metronome.png" width="250">
+    <img src="screenshots/tuner.png" width="250">
+    <img src="screenshots/tracks.png" width="250">
+</p>
 
 ## What to build next
 
